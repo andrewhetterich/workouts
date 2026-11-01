@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="version" content="oct26">
-<link rel="canonical" href="https://andrewhetterich.github.io/workouts/?v=1026">
-<title>B4 W7 · Ease Back In</title>
+<meta name="version" content="nov02">
+<link rel="canonical" href="https://andrewhetterich.github.io/workouts/?v=1102">
+<title>B4 W8 · Recover + NOLA</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; padding: 0; background: #0a0a0c; color: #e8e8ea; font-family: -apple-system, system-ui, sans-serif; }
@@ -24,6 +24,7 @@
   .tab.active { background: #f2f2f7; color: #0a0a0c; }
   .tab .dot { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: #34c759; margin-left: 4px; vertical-align: middle; }
   .tab.rest .dot { background: #5a5a62; }
+  .tab.travel .dot { background: #d8a24a; }
   .tab.active .dot { background: #0a0a0c; }
   main { padding: 16px; max-width: 640px; margin: 0 auto; }
   .day-h { margin: 0 0 4px; font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
@@ -31,9 +32,11 @@
   .banner { background: linear-gradient(135deg, #1a1f2e 0%, #1d1d28 100%); border: 1px solid #2a3148; border-radius: 12px; padding: 12px 14px; margin-bottom: 16px; font-size: 13px; line-height: 1.5; color: #c5cae0; }
   .banner.warn { background: linear-gradient(135deg, #2a1f15 0%, #281d1a 100%); border-color: #482e15; color: #e0c8a5; }
   .banner.coach { background: linear-gradient(135deg, #1a2a1f 0%, #1d281d 100%); border-color: #2a4830; color: #b5d8b8; }
+  .banner.otf { background: linear-gradient(135deg, #2a1a1a 0%, #2a1518 100%); border-color: #5a2a2a; color: #f0b8b8; }
   .banner.zone { background: linear-gradient(135deg, #10222a 0%, #10202a 100%); border-color: #1f4a5a; color: #8ad8e8; }
   .banner.load { background: linear-gradient(135deg, #241528 0%, #221528 100%); border-color: #6a2a7a; color: #e0a8f0; }
   .banner.sick { background: linear-gradient(135deg, #2a2410 0%, #281f10 100%); border-color: #5a4a20; color: #e8cd8a; }
+  .banner.travel { background: linear-gradient(135deg, #2a2410 0%, #281f10 100%); border-color: #5a4a20; color: #e8cd8a; }
   .banner.rest { background: linear-gradient(135deg, #16161d 0%, #18181f 100%); border-color: #2a2a34; color: #b8b8c5; }
   .banner b { color: #fff; font-weight: 700; }
   .section-h { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: #6a6a72; margin: 22px 0 10px; }
@@ -114,12 +117,12 @@
 <div class="hdr">
   <div class="hdr-top">
     <div>
-      <div class="hdr-ttl">Block 4 · Week 7</div>
-      <div class="hdr-wk">Oct 26 – Nov 1 · Ease Back In</div>
+      <div class="hdr-ttl">Block 4 · Week 8</div>
+      <div class="hdr-wk">Nov 2 – Nov 8 · Recover + NOLA</div>
     </div>
     <button class="plan-btn" onclick="document.getElementById('planModal').classList.add('on')">Plan ↗</button>
   </div>
-  <div class="hdr-sub">Back from illness · resume loading · ramp as you recover</div>
+  <div class="hdr-sub">Clear the infection · keep it light · bank energy for the trip</div>
   <div class="tabs" id="tabs"></div>
 </div>
 
@@ -128,87 +131,104 @@
 <div class="modal-bg" id="planModal">
   <div class="modal">
     <button class="modal-close" onclick="document.getElementById('planModal').classList.remove('on')">Close</button>
-    <h2 class="modal-h">Block 4 · Week 7 — Ease Back In</h2>
-    <div class="modal-sub">Shake the bug, re-establish rhythm, build toward NOLA</div>
+    <h2 class="modal-h">Block 4 · Week 8 — Recover + NOLA</h2>
+    <div class="modal-sub">Light week on purpose — arrive in New Orleans healthy</div>
 
-    <h3>✅ Big Win: Hamstring 4 → 6</h3>
+    <h3>The Call</h3>
     <ul>
-      <li>First real improvement in 7 weeks — and it happened during the week OFF</li>
-      <li>The loading set up the healing; the forced rest let it consolidate. Perfect sequence.</li>
-      <li>So we resume the loading that worked — but no running or hinges yet. Confirm the 6 holds under load first.</li>
+      <li>You're on antibiotics for bacterial sinusitis with lingering <b>chest congestion</b> — that's the symptom where you keep intensity DOWN</li>
+      <li>Bachelor party weekend is a big load on its own (travel, late nights, alcohol) — this week banks energy for it</li>
+      <li>You don't need a training stimulus this week; you need to clear the infection and arrive healthy</li>
     </ul>
 
-    <h3>🤧 You're Still Sick — Ramp Gradually</h3>
+    <h3>🫁 Chest Check (every day)</h3>
     <ul>
-      <li>RHR 65 (normal ~45), run down, congested. This is an ease-BACK, not a charge-back.</li>
-      <li><b>Neck check:</b> above-the-neck congestion = gentle movement OK. Chest symptoms / fever / body aches back → rest.</li>
-      <li>Keep cardio easy (no hard HR efforts) and lifts moderate (no maxing) until you're clearly better.</li>
-      <li>Feel worse during a session → stop. Earlier days are lighter on purpose; build later in the week only if recovering.</li>
-    </ul>
-
-    <h3>😴 Sleep Is the Priority</h3>
-    <ul>
-      <li>5-6h is keeping the bug around (your read and the data agree)</li>
-      <li>This week, 7-8h a night matters more than any workout — it's what gets you healthy for NOLA</li>
+      <li>Chest congestion present or worse that day → keep it very easy or skip. Below-the-neck symptoms = no hard efforts.</li>
+      <li>OTF: <b>bike not run</b>, cap effort at RPE ~6, do strength portions light. Sit out or leave early if the chest flares.</li>
+      <li>No exercise guidance was given at the clinic — if the chest isn't improving after a few days on the antibiotic, call them back.</li>
     </ul>
 
     <h3>The Week</h3>
     <ul>
-      <li>Mon — Easy re-entry: short bike + hamstring curls + mobility</li>
-      <li>Tue — Upper Push (moderate) + core + hamstring</li>
-      <li>Wed — Easy bike + hamstring curls + mobility</li>
-      <li>Thu — Upper Pull (moderate) + core + hamstring</li>
-      <li>Fri — Light full-body or bike + hamstring curls</li>
-      <li>Sat — Optional easy cardio + hamstring</li>
-      <li>Sun — Rest + export</li>
+      <li>Mon — OTF 2G (scaled: bike, moderate)</li>
+      <li>Tue — Easy movement + hamstring load</li>
+      <li>Wed — OTF 2G (scaled)</li>
+      <li>Thu — Easy + hamstring load (or rest)</li>
+      <li>Fri — Light apartment gym AM → fly to NOLA</li>
+      <li>Sat/Sun — NOLA: enjoy it (optional walk + rehab)</li>
     </ul>
 
-    <h3>NOLA Game Plan (~2 weekends out: Nov 7-9)</h3>
+    <h3>🍻 NOLA Heads-Up</h3>
     <ul>
-      <li>This week = get healthy + back in rhythm. Next week = ramp so you feel sharp.</li>
-      <li>Fastest way to feel good in New Orleans is to shake this bug now, not grind through it.</li>
+      <li><b>Ask your pharmacist if alcohol is okay with your specific antibiotic</b> — most are fine in moderation, a couple aren't, and all hit harder when run down. 30-second question.</li>
+      <li>Hydrate hard. Heavy drinking on a recovering infection is the main relapse risk — pace yourself and you'll feel the trip out.</li>
     </ul>
 
-    <h3>Hamstring Pain Rules (unchanged)</h3>
+    <h3>The Bright Side</h3>
     <ul>
-      <li>Dull ache ≤3/10 on curls OK · settle within 24h · sharp pain = stop · restart light (~30) and build</li>
+      <li>Recovery markers strong (RHR mid-40s, HRV rebounded) and <b>hamstring holding at 6</b> across another off week — it's genuinely healing</li>
+      <li>After NOLA, once you're healthy, we start the real rebuild — including the first gentle hinge back toward running</li>
     </ul>
   </div>
 </div>
 
 <script>
-const VERSION = 'oct26';
+const VERSION = 'nov02';
 const STORAGE_KEY = 'workout-logs-' + VERSION;
 
-const sickBanner = { type: 'sick', html: '<b>Still shaking a bug — autoregulate.</b> Keep it easy today. Above-the-neck symptoms = gentle movement is fine; if you feel worse during, or get chest/fever/body aches, stop and rest. Don\'t push HR. Sleep > any session this week.' };
-const loadRulesBanner = { type: 'load', html: '<b>Hamstring (now a 6!):</b> restart curls LIGHT (~30) and rebuild — dull ache ≤3/10, settle within 24h, sharp = stop. No running or hinges yet; we\'re confirming the 6 holds under load.' };
+const chestBanner = { type: 'sick', html: '<b>Chest check first.</b> Still on antibiotics with chest congestion — keep it easy. No hard HR efforts, cap RPE ~6. If the chest feels worse today, scale way back or skip. Movement, not a workout.' };
+const loadRulesBanner = { type: 'load', html: '<b>Hamstring (holding at 6):</b> low-stress loading continues — curls dull ache ≤3/10, settle within 24h. No running or hinges yet; the first hinge comes after NOLA when you\'re healthy.' };
 
 const data = {
   mon: {
-    title: 'Monday · Easy Re-entry',
-    meta: 'FFC or home · ~40 min · keep it light',
+    title: 'Monday · OTF 2G (scaled)',
+    meta: 'Orangetheory · keep it moderate',
     banners: [
-      sickBanner,
+      chestBanner,
+      { type: 'otf', html: '<b>Bike for all cardio — no running</b> (hamstring + you\'re sick). Strength blocks: moderate, skip anything overhead-max or that hinges the hamstring. Treat this as easy movement, not a push.' }
+    ],
+    sections: [
+      {
+        h: 'The Class (scaled)',
+        items: [
+          { id: 'otf', n: 'OTF 2G — Full Body', sub: 'Log duration + avg HR + how it felt', v: '', cue: 'Bike cardio, RPE ≤6. Note how the chest + energy handle it. Leave early if it\'s too much — totally fine this week.', type: 'otf' }
+        ]
+      },
+      {
+        h: '🟣 Hamstring Load (if the machine\'s free)',
+        items: [
+          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 30-35 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', loadcue: 'Optional add-on after class. Resume ~30-35 (where you left off). Dull ache ≤3/10, controlled. Skip if you\'re wiped from the class.', sets: 3 },
+          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true }
+        ]
+      }
+    ]
+  },
+  tue: {
+    title: 'Tuesday · Easy + Hamstring Load',
+    meta: 'FFC or home · ~40 min · light',
+    banners: [
+      chestBanner,
       loadRulesBanner
     ],
     sections: [
       {
-        h: 'Easy Cardio',
+        h: 'Easy Cardio (optional)',
         items: [
-          { id: 'cardio', n: 'Bike · very easy', sub: '20-30 min · Zone 1-2, HR low', rest: '—', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+bike', cue: 'First thing back + still sick — keep it genuinely easy, nose-breathing pace. Cut it short if you feel run down. This is about moving, not training.', type: 'cardio' }
+          { id: 'cardio', n: 'Bike or Walk · easy', sub: '20-30 min · very easy', rest: '—', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+bike', cue: 'Only if the chest feels okay. Easy, nose-breathing pace. A walk counts. Skip if run down.', type: 'cardio' }
         ]
       },
       {
-        h: '🟣 Hamstring Load (restart)',
+        h: '🟣 Hamstring Load',
         items: [
-          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 30 lb · restart light', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', loadcue: 'Back to 30 after the week off — confirm it still settles within 24h before we climb again. Controlled, dull ache ≤3/10 only. It\'s at a 6 now, so this should feel easy.', sets: 3 },
-          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Drive through the heel, pain-free.', sets: 3, noWeight: true },
-          { id: 'hammy', n: 'Supine Hamstring Isometric', sub: '3 × 40 sec', rest: 'Rest 30 sec', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: '~40% effort, pain-free.', sets: 3, noWeight: true, repUnit: 'sec' }
+          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 35 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', loadcue: 'If Monday settled clean, 35. Controlled lowering, dull ache ≤3/10.', sets: 3 },
+          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true },
+          { id: 'hammy', n: 'Supine Hamstring Isometric', sub: '3 × 40 sec', rest: 'Rest 30 sec', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Gentle, ~40% effort.', sets: 3, noWeight: true, repUnit: 'sec' }
         ]
       },
       {
-        h: 'Mobility',
+        h: 'Light Core + Mobility',
         items: [
+          { id: 'db', n: 'Dead Bugs', sub: '3 × 10/side', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=dead+bug+exercise', cue: 'Easy core, low back pinned.', sets: 3, noWeight: true },
           { type: 'stretch-list', items: [
             { n: 'Peloton Upper Body Stretch · 10 min', d: 'gentle', v: 'https://members.onepeloton.com/classes/yoga' },
             { n: 'Foot Rolling · frozen ball', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
@@ -217,156 +237,52 @@ const data = {
       }
     ]
   },
-  tue: {
-    title: 'Tuesday · Upper Push (moderate)',
-    meta: 'FFC Gold Coast · 50 min',
-    banners: [
-      sickBanner,
-      { type: 'coach', html: '<b>First lift back — keep it moderate, cap RPE ~7.</b> After a week off + still sick, this is a re-entry, not a test. Start floor press at 100 and build to 110 next week once you\'re healthy.' }
-    ],
-    sections: [
-      {
-        h: 'Warm-up',
-        items: [
-          { type: 'checklist', items: [
-            { n: 'Band Pull-Aparts', d: '20 reps', cue: 'Upper back.', v: 'https://www.youtube.com/results?search_query=band+pull+apart' },
-            { n: 'Band External Rotation (Shoulder ER)', d: '15/side', cue: 'Shoulder prep (left\'s still a 6).', v: 'https://www.youtube.com/results?search_query=band+external+rotation+shoulder' },
-            { n: 'Cat-Cow + Thoracic Rotations', d: '8 each', cue: 'Spine mobility.', v: 'https://www.youtube.com/results?search_query=cat+cow+thoracic+rotation' }
-          ]}
-        ]
-      },
-      {
-        h: 'Push (moderate — ease back)',
-        items: [
-          { id: 'fp', n: 'DB Floor Press (Neutral Grip)', sub: '3 × 8 @ 100 lb', rest: 'Rest 2:30', v: 'https://www.youtube.com/results?search_query=dumbbell+floor+press+neutral+grip', cue: 'Start at 100 (not 110) — first press back + run down. Roll-back loading. RPE ~7, leave reps in the tank. Build to 110 next week.', sets: 3 },
-          { id: 'lm', n: 'Landmine Press (single-arm)', sub: '3 × 10/side @ 20 lb', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=single+arm+landmine+press', cue: 'Hold 20. Left side first. Stop if it pinches beyond mild.', sets: 3 },
-          { id: 'tri', n: 'Cable Tricep Extension', sub: '3 × 12 @ 50 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=cable+tricep+pushdown', cue: 'Ease back to 50. Elbows pinned.', sets: 3 }
-        ]
-      },
-      {
-        h: '🟣 Hamstring Load — Isometric Day',
-        items: [
-          { id: 'hammy', n: 'Supine Hamstring Isometric', sub: '3 × 40 sec', rest: 'Rest 30 sec', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Non-curl day. Gentle, pain-free.', sets: 3, noWeight: true, repUnit: 'sec' },
-          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true }
-        ]
-      },
-      {
-        h: 'Core',
-        items: [
-          { id: 'pallof', n: 'Pallof Press', sub: '3 × 12/side @ 30 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=pallof+press', cue: 'Wide stance, soft knees.', sets: 3 },
-          { id: 'db', n: 'Dead Bugs', sub: '3 × 10/side', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=dead+bug+exercise', cue: 'Low back pinned, knees bent.', sets: 3, noWeight: true }
-        ]
-      }
-    ]
-  },
   wed: {
-    title: 'Wednesday · Easy Bike + Load',
-    meta: 'FFC or home · ~45 min',
+    title: 'Wednesday · OTF 2G (scaled)',
+    meta: 'Orangetheory · keep it moderate',
     banners: [
-      sickBanner,
-      loadRulesBanner
+      chestBanner,
+      { type: 'otf', html: '<b>Same as Monday — bike, not run. RPE ≤6.</b> If Monday\'s class set your recovery back at all, dial this one down further or make it a bike + light strength session only.' }
     ],
     sections: [
       {
-        h: 'Easy Cardio',
+        h: 'The Class (scaled)',
         items: [
-          { id: 'cardio', n: 'Bike · Zone 2', sub: '30-40 min easy · HR under 150', rest: '—', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+bike', cue: 'Easy, conversational. If you\'re feeling better than Monday, you can go a touch longer — but still no hard efforts while sick.', type: 'cardio' }
+          { id: 'otf', n: 'OTF 2G — Full Body', sub: 'Log duration + avg HR + how it felt', v: '', cue: 'Bike cardio, moderate. Note the chest + energy vs Monday.', type: 'otf' }
         ]
       },
       {
-        h: '🟣 Hamstring Load',
+        h: '🟣 Hamstring Load (if the machine\'s free)',
         items: [
-          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 30-35 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', loadcue: 'If Monday settled clean, nudge to 35. If not, stay 30. Controlled lowering, dull ache ≤3/10.', sets: 3 },
-          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true },
-          { id: 'hammy', n: 'Supine Hamstring Isometric', sub: '3 × 40 sec', rest: 'Rest 30 sec', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Gentle.', sets: 3, noWeight: true, repUnit: 'sec' }
-        ]
-      },
-      {
-        h: 'Mobility',
-        items: [
-          { type: 'stretch-list', items: [
-            { n: 'Peloton Upper Body Stretch · 15 min', d: 'gentle', v: 'https://members.onepeloton.com/classes/yoga' },
-            { n: 'Hip CARs', d: '5/side · rotation only', v: 'https://www.youtube.com/results?search_query=hip+cars' },
-            { n: 'Foot Rolling · frozen ball', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
-          ]}
+          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 35 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', loadcue: 'Optional after class. Dull ache ≤3/10.', sets: 3 },
+          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true }
         ]
       }
     ]
   },
   thu: {
-    title: 'Thursday · Upper Pull (moderate)',
-    meta: 'FFC Gold Coast · 50 min',
+    title: 'Thursday · Easy + Load (or rest)',
+    meta: 'FFC or home · light / optional',
     banners: [
-      sickBanner,
-      { type: 'coach', html: '<b>Pull day, moderate.</b> By now you should be improving — but keep RPE ~7, no maxing. Watch the left shoulder on pull-ups; swap to pulldown if it talks.' }
+      chestBanner,
+      { type: 'rest', html: '<b>Day before travel — easy or rest, your call.</b> If you\'re feeling good, a light upper + hamstring session is fine. If you\'re still clearing the chest or busy packing, just do the hamstring rehab and rest up for the flight.' }
     ],
     sections: [
       {
-        h: 'Warm-up',
+        h: 'Optional Light Upper',
         items: [
-          { type: 'checklist', items: [
-            { n: 'Band Pull-Aparts', d: '20 reps', cue: 'Squeeze blades.', v: 'https://www.youtube.com/results?search_query=band+pull+apart' },
-            { n: 'Band External Rotation (Shoulder ER)', d: '15/side', cue: 'Shoulder prep.', v: 'https://www.youtube.com/results?search_query=band+external+rotation+shoulder' },
-            { n: 'Scapular Pull-ups', d: '8 reps', cue: 'Groove safe pull mechanics.', v: 'https://www.youtube.com/results?search_query=scapular+pull+ups' }
-          ]}
+          { id: 'lm', n: 'Landmine Press', sub: '2-3 × 10/side @ 20 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=single+arm+landmine+press', cue: 'Only if you feel good. Moderate, shoulder-friendly.', sets: 3 },
+          { id: 'csr', n: 'Chest-Supported DB Row', sub: '2-3 × 10 @ 45/hand', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=chest+supported+dumbbell+row', cue: 'Squeeze the back. Keep it easy.', sets: 3 }
         ]
       },
       {
-        h: 'Pull (moderate — ease back)',
-        items: [
-          { id: 'pu', n: 'Pull-ups', sub: '4 × 5-6 (sub-max)', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=pull+up+strict+form', cue: 'Keep them easy after the week off + illness. Strict, no swing. Left shoulder complains → swap to an extra lat pulldown set.', sets: 4, noWeight: true },
-          { id: 'csr', n: 'Chest-Supported DB Row', sub: '3 × 10 @ 45/hand', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=chest+supported+dumbbell+row', cue: 'Chest supported, squeeze the back.', sets: 3 },
-          { id: 'lpd', n: 'Lat Pulldown (Neutral Grip)', sub: '3 × 10 @ 100-110', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=neutral+grip+lat+pulldown', cue: 'Start 100, build if it feels good. Neutral grip, controlled.', sets: 3 },
-          { id: 'fp2', n: 'Face Pulls', sub: '3 × 15 @ 30 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=face+pull+rope', cue: 'Shoulder hygiene.', sets: 3 }
-        ]
-      },
-      {
-        h: '🟣 Hamstring Load — Isometric Day',
+        h: '🟣 Hamstring Load',
         items: [
           { id: 'hammy', n: 'Supine Hamstring Isometric', sub: '3 × 40 sec', rest: 'Rest 30 sec', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Gentle, pain-free.', sets: 3, noWeight: true, repUnit: 'sec' },
           { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true }
         ]
       },
       {
-        h: 'Arms',
-        items: [
-          { id: 'bihc', n: 'Hammer Curl', sub: '3 × 10 @ 25 lb', rest: 'Superset ↓', v: 'https://www.youtube.com/results?search_query=dumbbell+hammer+curl', cue: 'Superset with reverse curls.', sets: 3 },
-          { id: 'bicc', n: 'Reverse Cable Curl', sub: '3 × 12 @ 25 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=reverse+cable+curl', cue: 'Superset with hammers.', sets: 3 }
-        ]
-      }
-    ]
-  },
-  fri: {
-    title: 'Friday · Light Full-Body + Load',
-    meta: 'FFC or home · 45 min',
-    banners: [
-      sickBanner,
-      loadRulesBanner
-    ],
-    sections: [
-      {
-        h: 'Choose Your Cardio',
-        items: [
-          { id: 'cardio', n: 'Bike · Zone 2 (or skip if lifting feels like enough)', sub: '20-30 min easy', rest: '—', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+bike', cue: 'Optional opener. If you\'re still run down, just do the strength + hamstring below and skip this.', type: 'cardio' }
-        ]
-      },
-      {
-        h: 'Light Full-Body (what feels good)',
-        items: [
-          { id: 'lm', n: 'Landmine Press', sub: '3 × 10/side @ 20 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=single+arm+landmine+press', cue: 'Moderate, shoulder-friendly.', sets: 3 },
-          { id: 'csr', n: 'Chest-Supported DB Row', sub: '3 × 10 @ 45/hand', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=chest+supported+dumbbell+row', cue: 'Squeeze the back.', sets: 3 },
-          { id: 'fp2', n: 'Face Pulls', sub: '3 × 15 @ 30 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=face+pull+rope', cue: 'Shoulder health.', sets: 3 }
-        ]
-      },
-      {
-        h: '🟣 Hamstring Load',
-        items: [
-          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 35 lb (if settling)', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', loadcue: 'Third curl day. If the week\'s been settling clean, 35 is the target. This is the load we\'ll build from next week toward reintroducing a hinge.', sets: 3 },
-          { id: 'gb', n: 'Single-Leg Glute Bridge', sub: '3 × 12/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=single+leg+glute+bridge', cue: 'Pain-free.', sets: 3, noWeight: true },
-          { id: 'hammy', n: 'Supine Hamstring Isometric', sub: '3 × 40 sec', rest: 'Rest 30 sec', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Gentle.', sets: 3, noWeight: true, repUnit: 'sec' }
-        ]
-      },
-      {
         h: 'Mobility',
         items: [
           { type: 'stretch-list', items: [
@@ -377,30 +293,47 @@ const data = {
       }
     ]
   },
-  sat: {
-    title: 'Saturday · Optional Easy',
-    meta: 'Optional · listen to your body',
+  fri: {
+    title: 'Friday · Light AM → Fly to NOLA',
+    meta: 'Apartment gym (early) · optional',
     banners: [
-      { type: 'rest', html: '<b>Optional day.</b> If you\'re feeling better and want it, an easy bike + hamstring work is great. If you\'re still run down, rest fully — a weekend of good sleep heading into next week\'s ramp is the smarter play. Your call based on how the week went.' }
+      { type: 'travel', html: '<b>Quick, light, before the flight — totally optional.</b> If you\'re up with time, a short mobility + hamstring routine leaves you loose for travel. If you\'d rather sleep in before a big weekend, do that — rest is the better call heading into NOLA.' },
+      chestBanner
     ],
     sections: [
       {
-        h: 'If You Want It',
+        h: 'Quick Routine (~20 min) · optional',
         items: [
-          { id: 'cardio', n: 'Easy Bike or Walk', sub: '30-40 min easy', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+bike', cue: 'Easy only. A long walk counts. Keep it enjoyable.', type: 'cardio' },
-          { id: 'hammy', n: 'Hamstring Iso + Single-Leg Bridge', sub: '3 × 40 sec iso + 3 × 12 bridge', rest: 'Gentle', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Keep the rhythm. Pain-free.', sets: 3, noWeight: true, repUnit: 'sec' },
+          { id: 'hammy', n: 'Hamstring Iso + Single-Leg Bridge', sub: '3 × 40 sec iso + 3 × 12 bridge', rest: 'Gentle', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Keep the hamstring rhythm. Pain-free, no gear needed.', sets: 3, noWeight: true, repUnit: 'sec' },
+          { id: 'push', n: 'Push-ups (optional)', sub: '2-3 × 12-15', rest: 'Flow', v: 'https://www.youtube.com/results?search_query=push+up+form', cue: 'Optional upper pump. Stop if the left shoulder or chest says no.', sets: 3, noWeight: true },
           { type: 'stretch-list', items: [
-            { n: 'Foot Rolling · frozen ball', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
+            { n: 'Cat-Cow + Thoracic Rotations', d: '8 each', v: 'https://www.youtube.com/results?search_query=cat+cow+thoracic+rotation' },
+            { n: 'Foot Rolling · ball or bottle', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
           ]}
         ]
       }
     ]
   },
-  sun: {
-    title: 'Sunday · Rest + Export',
-    meta: 'Body Check + Export',
+  sat: {
+    title: 'Saturday · New Orleans',
+    meta: 'Bachelor party · enjoy it',
     banners: [
-      { type: 'rest', html: '<b>Full rest.</b> Fill in the body check, then export + send logs/Apple Health. Key reads: <b>is the illness gone</b> (RHR back to mid-40s?), <b>did the hamstring hold at 6</b> under resumed loading, and did the shoulder stay quiet. If you\'re healthy and the hamstring held, next week we ramp + plan the first gentle hinge pre-NOLA.' }
+      { type: 'travel', html: '<b>It\'s your bachelor party — be present for it.</b> No structured training. The most you\'d want is a walk (you\'ll get plenty just being out) and the 5-min hamstring rehab if you remember. Hydrate, pace the drinking (still recovering + on antibiotics), and have a blast.' }
+    ],
+    sections: [
+      {
+        h: 'Optional · only if you want it',
+        items: [
+          { id: 'hammy', n: 'Hamstring Iso + Bridge', sub: '3 × 40 sec iso + 3 × 12 bridge', rest: 'Gentle', v: 'https://www.youtube.com/results?search_query=hamstring+isometric+heel+dig', cue: 'Floor routine, no gear. Only if it\'s easy to fit in — don\'t stress it.', sets: 3, noWeight: true, repUnit: 'sec' }
+        ]
+      }
+    ]
+  },
+  sun: {
+    title: 'Sunday · New Orleans',
+    meta: 'Bachelor party · recover + enjoy',
+    banners: [
+      { type: 'rest', html: '<b>Enjoy the last of the trip.</b> Prioritize water and whatever sleep you can grab — you\'re still shaking an infection. Fill in the body check + export whenever works around travel (you fly back Monday). Nothing else required today.' }
     ],
     sections: [
       { type: 'body-check' },
@@ -426,10 +359,10 @@ function set(k, v) { logs[k] = v; save(); }
 
 function renderTabs() {
   const days = [['mon','M'],['tue','T'],['wed','W'],['thu','Th'],['fri','F'],['sat','Sa'],['sun','Su']];
-  const restDays = ['sat','sun'];
+  const travelDays = ['fri','sat','sun'];
   document.getElementById('tabs').innerHTML = days.map(([k,l]) => {
     const done = logs[`${k}_done`] ? `<span class="dot"></span>` : '';
-    const cls = restDays.includes(k) ? 'rest' : '';
+    const cls = travelDays.includes(k) ? 'travel' : '';
     return `<div class="tab ${cls} ${k===activeDay?'active':''}" onclick="setDay('${k}')">${l}${done}</div>`;
   }).join('');
 }
@@ -481,10 +414,10 @@ function renderItem(it, dayKey) {
   }
   if (it.type === 'week-notes') {
     return `
-      <textarea class="note-area" placeholder="Is the illness gone? (RHR, energy)" onchange="set('wk_sick', this.value)">${get('wk_sick')}</textarea>
-      <textarea class="note-area" placeholder="⚕️ Did the hamstring hold at 6 under resumed loading?" onchange="set('wk_hammy', this.value)">${get('wk_hammy')}</textarea>
-      <textarea class="note-area" placeholder="Shoulder + how the lifts felt coming back" onchange="set('wk_easy', this.value)">${get('wk_easy')}</textarea>
-      <textarea class="note-area" placeholder="Feeling ready to ramp + test a gentle hinge next week (pre-NOLA)?" onchange="set('wk_notes', this.value)">${get('wk_notes')}</textarea>
+      <textarea class="note-area" placeholder="Is the infection clearing on the antibiotic? Chest better?" onchange="set('wk_sick', this.value)">${get('wk_sick')}</textarea>
+      <textarea class="note-area" placeholder="⚕️ Hamstring still holding at 6?" onchange="set('wk_hammy', this.value)">${get('wk_hammy')}</textarea>
+      <textarea class="note-area" placeholder="How was NOLA? How are you feeling coming out of it?" onchange="set('wk_easy', this.value)">${get('wk_easy')}</textarea>
+      <textarea class="note-area" placeholder="Ready to start the real rebuild next week (first gentle hinge)?" onchange="set('wk_notes', this.value)">${get('wk_notes')}</textarea>
       <button class="export-btn" onclick="exportWeek()">📤 Export My Week</button>`;
   }
 
@@ -519,6 +452,13 @@ function renderItem(it, dayKey) {
         <input class="ipt" placeholder="distance / time" value="${get(cid+'_dist')}" onchange="set('${cid}_dist', this.value)">
         <input class="ipt" placeholder="avg HR" value="${get(cid+'_hr')}" onchange="set('${cid}_hr', this.value)">
       </div>`;
+  } else if (it.type === 'otf') {
+    setRows = `
+      <div class="set-row">
+        <div class="set-lbl">Log</div>
+        <input class="ipt" placeholder="duration (min)" value="${get(cid+'_dur')}" onchange="set('${cid}_dur', this.value)">
+        <input class="ipt" inputmode="numeric" placeholder="avg HR" value="${get(cid+'_hr')}" onchange="set('${cid}_hr', this.value)">
+      </div>`;
   }
 
   const cardClass = (isDone?'done ':'') + (isOpen?'open':'');
@@ -544,7 +484,7 @@ function renderItem(it, dayKey) {
           <div class="rpe-lbl">RPE</div>
           <input class="ipt" inputmode="decimal" placeholder="1-10" value="${get(cid+'_rpe')}" onchange="set('${cid}_rpe', this.value)">
         </div>
-        <textarea class="note-area" placeholder="Notes (energy, illness, 24h hamstring response)" onchange="set('${cid}_notes', this.value)">${get(cid+'_notes')}</textarea>
+        <textarea class="note-area" placeholder="Notes (energy, chest, 24h hamstring response)" onchange="set('${cid}_notes', this.value)">${get(cid+'_notes')}</textarea>
       </div>
     </div>`;
 }
@@ -589,7 +529,7 @@ function renderDay() {
   html += `
     <div class="day-notes">
       <div class="day-notes-ttl">Day notes</div>
-      <textarea class="note-area" placeholder="Energy, illness, sleep, hamstring response..." onchange="set('${activeDay}_notes', this.value)">${get(activeDay+'_notes')}</textarea>
+      <textarea class="note-area" placeholder="Energy, chest/illness, sleep, hamstring..." onchange="set('${activeDay}_notes', this.value)">${get(activeDay+'_notes')}</textarea>
     </div>`;
   const dayDone = logs[`${activeDay}_done`];
   html += `
@@ -607,8 +547,8 @@ function toggleDay() {
 }
 
 function exportWeek() {
-  let out = '=== Week of Oct 26–Nov 1 — BLOCK 4 Week 7 (Ease Back In · post-illness · resume hamstring loading · pre-NOLA) ===\n\n';
-  const dayOrder = [['mon','Monday — Easy Re-entry'],['tue','Tuesday — Upper Push'],['wed','Wednesday — Easy Bike + Load'],['thu','Thursday — Upper Pull'],['fri','Friday — Light Full-Body + Load'],['sat','Saturday — Optional Easy'],['sun','Sunday — Rest']];
+  let out = '=== Week of Nov 2–8 — BLOCK 4 Week 8 (Recover + NOLA · post-sinusitis / antibiotics · 2 scaled OTF · bachelor party) ===\n\n';
+  const dayOrder = [['mon','Monday — OTF 2G (scaled)'],['tue','Tuesday — Easy + Hamstring Load'],['wed','Wednesday — OTF 2G (scaled)'],['thu','Thursday — Easy + Load'],['fri','Friday — Light AM + Fly to NOLA'],['sat','Saturday — New Orleans'],['sun','Sunday — New Orleans']];
   dayOrder.forEach(([k,l]) => {
     const done = logs[`${k}_done`] ? '✓' : '○';
     out += `--- ${l} ${done} ---\n`;
