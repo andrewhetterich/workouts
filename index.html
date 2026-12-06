@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="version" content="nov30">
-<link rel="canonical" href="https://andrewhetterich.github.io/workouts/?v=1130">
-<title>B5 W1 · December Reset</title>
+<meta name="version" content="dec07">
+<link rel="canonical" href="https://andrewhetterich.github.io/workouts/?v=1207">
+<title>B5 W2 · Build</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; padding: 0; background: #0a0a0c; color: #e8e8ea; font-family: -apple-system, system-ui, sans-serif; }
@@ -66,6 +66,11 @@
   .newcue b { color: #e0d0ff; }
   .interval-box { background: #1a1525; border: 1px solid #48284a; border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; font-size: 12px; color: #e8c8e8; line-height: 1.6; }
   .interval-box b { color: #fff; }
+  .script { width: 100%; border-collapse: collapse; margin: 6px 0 4px; font-size: 12px; }
+  .script td { padding: 5px 6px; border-bottom: 1px solid #2e2238; }
+  .script td:first-child { font-variant-numeric: tabular-nums; color: #fff; font-weight: 700; white-space: nowrap; }
+  .script tr.jog td { color: #f0d0ff; }
+  .script tr.walk td:last-child { color: #a8d8b0; }
   .sets { display: flex; flex-direction: column; gap: 6px; }
   .set-row { display: grid; grid-template-columns: 28px 1fr 1fr; gap: 8px; align-items: center; }
   .set-row.norep { grid-template-columns: 28px 1fr; }
@@ -90,6 +95,8 @@
   .cl-detail { font-size: 12px; color: #8a8a92; margin-top: 1px; }
   .cl-cue { font-size: 11px; color: #7a8a9a; margin-top: 3px; font-style: italic; line-height: 1.4; }
   .cl-vid { color: #6a8aff; text-decoration: none; font-size: 11px; padding: 3px 7px; border: 1px solid #2a3a5a; border-radius: 5px; flex-shrink: 0; }
+  .protein-row { display: grid; grid-template-columns: 1fr 96px; gap: 10px; align-items: center; padding: 10px 14px; border-top: 1px solid #1d1d24; }
+  .protein-row .cl-nm { font-size: 13px; }
   .stretch-list { background: #16161b; border: 1px solid #20202a; border-radius: 12px; padding: 4px 0; margin-bottom: 10px; }
   .stretch { padding: 11px 14px; border-bottom: 1px solid #1d1d24; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
   .stretch:last-child { border-bottom: none; }
@@ -118,12 +125,12 @@
 <div class="hdr">
   <div class="hdr-top">
     <div>
-      <div class="hdr-ttl">Block 5 · Week 1</div>
-      <div class="hdr-wk">Nov 30 – Dec 6 · December Reset</div>
+      <div class="hdr-ttl">Block 5 · Week 2</div>
+      <div class="hdr-wk">Dec 7 – Dec 13 · Build</div>
     </div>
     <button class="plan-btn" onclick="document.getElementById('planModal').classList.add('on')">Plan ↗</button>
   </div>
-  <div class="hdr-sub">Rebuild the habit · running returns · 40 weeks to Sept 3</div>
+  <div class="hdr-sub">Weights up ~10% · runs to 30 min · ENT follow-up Thu</div>
   <div class="tabs" id="tabs"></div>
 </div>
 
@@ -132,76 +139,78 @@
 <div class="modal-bg" id="planModal">
   <div class="modal">
     <button class="modal-close" onclick="document.getElementById('planModal').classList.remove('on')">Close</button>
-    <h2 class="modal-h">Block 5 · Week 1 — December Reset</h2>
-    <div class="modal-sub">Rebuild the morning habit now · build in January · peak for September 3</div>
+    <h2 class="modal-h">Block 5 · Week 2: Build</h2>
+    <div class="modal-sub">Week 1 rebuilt the habit · Week 2 starts adding back strength and running</div>
 
-    <h3>The Big Picture</h3>
+    <h3>Last Week</h3>
     <ul>
-      <li><b>December:</b> rebuild the 5 AM routine and get back to base. Weeks 1–2 are re-entry, then we build.</li>
-      <li><b>January:</b> the real build: strength progressions, structured running, nutrition targets.</li>
-      <li><b>Wedding, Sept 3:</b> about 40 weeks out. That's a long runway, so there's no need to rush this month.</li>
+      <li>7 of 7 sessions, daily basics 6–7 days out of 7, 8,000–15,000 steps a day</li>
+      <li>Both run/walks easy and controlled (avg HR 118 and about 125)</li>
+      <li>Hamstring 6/10: only bothered by deep stretches, quiet during the RDL, curls and runs</li>
     </ul>
 
-    <h3>Where You're Starting</h3>
+    <h3>This Week's Progressions</h3>
     <ul>
-      <li>Last workout was Nov 6; last run was mid-September</li>
-      <li>On normal days RHR is 47–50 and HRV is 55–65, close to your pre-illness baseline</li>
-      <li>VO2 reads about 43 (it was 52 in September). Part of that is real detraining and part is the watch having no runs to estimate from. It comes back fast.</li>
-      <li>Hamstring: feels normal after 11 weeks, so running and hinging can come back carefully</li>
+      <li>Floor press 90 → 100 · landmine 15 → 20 · triceps 45 → 50</li>
+      <li>RDL 45 → 65 · leg curl 40 → 45 · leg press 160 → 170</li>
+      <li>Running: Tuesday 3 × 10 min jogs (30 min) · Saturday 30 min continuous outside</li>
+      <li>Pull-ups and rows stay the same (shoulder pinching, form). Everything else holds.</li>
+      <li>RPE cap stays at 7–7.5. If a new weight feels like an 8 or more, drop back.</li>
     </ul>
 
-    <h3>This Week's Rules</h3>
+    <h3>Hamstring Rule: Load It, Don't Stretch It</h3>
     <ul>
-      <li><b>RPE cap 7 on everything.</b> Loads start at about 80% of your pre-illness numbers.</li>
-      <li><b>Easy cardio only, HR under 150.</b> No HIIT or speed work while there's chest congestion.</li>
-      <li><b>Return to running is run/walk.</b> No sprinting or strides for several weeks; fast running is where hamstrings re-tear.</li>
-      <li><b>Vertigo precautions:</b> get up slowly from the floor and bench, no heavy overhead work, hold the treadmill rail and stop the belt if you get dizzy.</li>
+      <li>Keep loading: curls, RDL, running</li>
+      <li>In yoga, skip or bend your knees in forward folds, wide-leg folds, standing splits and hurdler stretches</li>
+      <li>Same pain rules as before: a dull ache up to 3/10 is OK, it should settle within 24 hours, sharp pain means stop</li>
     </ul>
 
-    <h3>⚕️ Please Book a Follow-Up</h3>
+    <h3>⚕️ Health Checklist</h3>
     <ul>
-      <li>About 6 weeks of symptoms, a finished antibiotic course (Augmentin, done ~Nov 11), and still congested with vertigo. That's worth a PCP visit, possibly ENT.</li>
-      <li>Go sooner for vertigo with hearing loss or ringing, a fever coming back, shortness of breath, or a spinning episode that won't stop.</li>
-      <li>Good news on the antibiotic: Augmentin doesn't carry the tendon risk that some others do.</li>
+      <li><b>Augmentin:</b> morning and evening with food, through about Dec 14. For the missed dose, don't double up; take the next one at its normal time and ask the pharmacist whether to add the missed one at the end.</li>
+      <li><b>ENT follow-up Thursday (CT results).</b> Ask: any exercise limits, what's behind the vertigo, and what happens if this course doesn't clear it.</li>
+      <li><b>January:</b> pH test and two sleep tests. These usually check for reflux and breathing problems during sleep, both of which can drive sinus and throat symptoms and poor sleep. Follow their prep instructions exactly.</li>
+      <li><b>Vitamin D:</b> 5,000 IU a day is above the 4,000 IU general upper limit for adults. That's fine short-term if your doctor wants it, and Crohn's absorption is one reason they might. Message your GI doctor to confirm the dose and when to recheck. Take it with a meal that has some fat.</li>
     </ul>
 
-    <h3>🥶 Winter Cardio Plan</h3>
+    <h3>🥶 Weather (NWS forecast updated Dec 5)</h3>
     <ul>
-      <li>Weekday cardio stays at FFC: treadmill (1% incline), bike or elliptical.</li>
-      <li><b>Saturdays outside when:</b> feels-like temperature is about 15°F or warmer, paths are clear of ice, and wind is manageable (run out into the wind on the lakefront, back with it).</li>
-      <li><b>Treadmill when:</b> it's icy (a slip is a classic hamstring or groin strain), below about 10°F feels-like, or the cold air makes you cough while you're still congested.</li>
-      <li>Warm up indoors first, wear layers, and cover your mouth with a buff to warm the air.</li>
-      <li>This Saturday: high 47°F, partly sunny, after rain Friday. Good to run outside.</li>
+      <li>Mon–Sat dry and sunny, highs 40–50°F, about 31–39°F at 5 AM</li>
+      <li>Tuesday run on the treadmill (your pick). Saturday Dec 12: 50°F and mostly sunny, so run outside.</li>
+      <li>Check the forecast the night before, since a week-out forecast can shift.</li>
     </ul>
 
-    <h3>🍽️ Nutrition (Weeks 1–2 = Habits)</h3>
+    <h3>🍽️ Nutrition: Protein Only (for now)</h3>
     <ul>
-      <li>Protein at every meal (about 150 g a day), vegetables twice a day, about 3 L of water</li>
-      <li>Book an InBody at FFC this month to set the wedding baseline (Aug: 170.9 lb, 18.5% body fat)</li>
-      <li>In January we set specific targets from that scan. Keep the foods that sit well with your Crohn's.</li>
-      <li>One honest note: your worst heart rate and HRV days in November were all weekend nights. For a September goal, that's the lever with the most upside.</li>
+      <li>About 150 g a day, spread across meals (30–40 g each). Log the number in Daily Basics.</li>
+      <li>Baseline InBody: Dec 2 (173.4 lb, 22.5% body fat, 76.9 lb muscle). Rescan in early or mid January under the same conditions: early morning, before eating or training, not after a salty or drinking weekend.</li>
+      <li>Target by September: about 18% body fat (your August level).</li>
     </ul>
   </div>
 </div>
 
 <script>
-const VERSION = 'nov30';
+const VERSION = 'dec07';
 const STORAGE_KEY = 'workout-logs-' + VERSION;
 
 const HABITS = [
-  { n: '7,000+ steps', d: 'You averaged about 4,000 in November. Walk to work, take stairs.' },
-  { n: 'Protein at every meal', d: 'About 150 g a day total' },
-  { n: 'Water ~3 L', d: 'More while you\'re still congested' },
-  { n: 'In bed by 9:30 PM', d: 'Protects the 5 AM alarm and your recovery' }
+  { n: '7,000+ steps', d: 'You averaged 8,000–15,000 last week. Keep it going.' },
+  { n: 'Protein ~150 g', d: '30–40 g at each meal. Log the number below.' },
+  { n: 'Water ~3 L', d: 'More while on the antibiotic' },
+  { n: 'In bed by 9:00 PM', d: 'You\'re usually down by 8:30–9; protect it' },
+  { n: 'Meds: Augmentin AM + PM, vitamin D with food', d: 'Antibiotic through about Dec 14' }
 ];
+
+const runRules = { type: 'load', html: '<b>Hamstring rule:</b> any tightness while running → walk the rest. Keep HR under 150. The first 5 minutes should feel almost too slow (you came out hot last Saturday).' };
+const yogaCue = 'Right after the session. <b>Skip forward folds, wide-leg folds and standing splits</b>, or bend your knees in them. The hamstring wants loading, not stretching.';
 
 const data = {
   mon: {
     title: 'Monday · Upper Push + Core',
-    meta: 'FFC Gold Coast · ~50 min · re-entry',
+    meta: 'FFC Gold Coast · ~55 min',
     banners: [
-      { type: 'coach', html: '<b>Day one back.</b> The goal is to show up and move well, not to test anything. Loads are about 80% of where you were. Cap everything at RPE 7 and leave the gym wanting more.' },
-      { type: 'sick', html: '<b>Still getting over the illness:</b> if your chest feels worse during the session, cut it short. Get up slowly from the floor press (vertigo).' }
+      { type: 'coach', html: '<b>Build week.</b> Floor press goes to 100 (90 was RPE 7). Triceps 50, landmine 20. Cap at RPE 7–7.5; if a new weight feels like an 8 or more, drop back to last week\'s.' },
+      { type: 'sick', html: 'Still on the antibiotic: if your chest feels worse during the session, cut it short. Get up slowly from the floor (vertigo).' }
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
@@ -211,7 +220,7 @@ const data = {
           { type: 'checklist', items: [
             { n: 'Band Pull-Aparts', d: '20 reps', cue: 'Arms straight, squeeze shoulder blades.', v: 'https://www.youtube.com/results?search_query=band+pull+apart' },
             { n: 'Band External Rotation (Shoulder ER)', d: '15/side', cue: 'Elbow pinned to your side, forearm rotates outward.', v: 'https://www.youtube.com/results?search_query=band+external+rotation+shoulder' },
-            { n: 'Cat-Cow + Thoracic Rotations', d: '8 each', cue: 'Wake up the spine after weeks of sitting.', v: 'https://www.youtube.com/results?search_query=cat+cow+thoracic+rotation' },
+            { n: 'Cat-Cow + Thoracic Rotations', d: '8 each', cue: 'Loosen the spine.', v: 'https://www.youtube.com/results?search_query=cat+cow+thoracic+rotation' },
             { n: 'Hip CARs', d: '5/side', cue: 'Slow, controlled circles.', v: 'https://www.youtube.com/results?search_query=hip+cars' }
           ]}
         ]
@@ -219,16 +228,16 @@ const data = {
       {
         h: 'Push',
         items: [
-          { id: 'fp', n: 'DB Floor Press (Neutral Grip)', sub: '3 × 8 @ 90 lb total (45s)', rest: 'Rest 2:30', warmup: '<b>Ramp:</b> 8 reps with the 25s → 5 reps with the 35s → working sets with the 45s', v: 'https://www.youtube.com/results?search_query=dumbbell+floor+press+neutral+grip', cue: 'You were at 110 before the illness, so 90 is the re-entry load. Use the roll-back setup (dumbbells on your thighs, then roll back). RPE 7. If it feels easy, that\'s the point; it goes up next week.', sets: 3 },
-          { id: 'lm', n: 'Landmine Press (single-arm)', sub: '3 × 10/side @ 15 lb', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=single+arm+landmine+press', cue: 'Start on the left (weaker) side and match reps on the right. Angled press keeps the shoulders happy.', sets: 3 },
-          { id: 'tri', n: 'Cable Tricep Pushdown (rope)', sub: '3 × 12 @ 45 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=cable+tricep+pushdown+rope', cue: 'Elbows pinned at your sides. You were at 55, so 45 for week one.', sets: 3 }
+          { id: 'fp', n: 'DB Floor Press (Neutral Grip)', sub: '3 × 8 @ 100 lb total (50s)', rest: 'Rest 2:30', warmup: '<b>Ramp:</b> 8 reps with the 25s → 5 reps with the 40s → working sets with the 50s', v: 'https://www.youtube.com/results?search_query=dumbbell+floor+press+neutral+grip', cue: 'Up from 90 (RPE 7 last week). Roll-back setup. If the left shoulder pinches more than "slightly noticeable," go back to the 45s.', sets: 3 },
+          { id: 'lm', n: 'Landmine Press (single-arm)', sub: '3 × 10/side @ 20 lb', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=single+arm+landmine+press', cue: 'Up from 15 (felt solid, shoulder fine). Start on the left side and match reps on the right.', sets: 3 },
+          { id: 'tri', n: 'Cable Tricep Pushdown (rope)', sub: '3 × 12 @ 50 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=cable+tricep+pushdown+rope', cue: 'Up from 45 (RPE 7, good form). Elbows pinned at your sides.', sets: 3 }
         ]
       },
       {
         h: 'Core',
         items: [
-          { id: 'cc', n: 'Cable Crunch (Kneeling)', sub: '3 × 12 @ 50 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=kneeling+cable+crunch', cue: 'Crunch from the ribs, not the hips. 2-second lowering on the way up.', sets: 3 },
-          { id: 'pallof', n: 'Pallof Press', sub: '3 × 10/side @ 25 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=pallof+press', cue: 'Press straight out and resist the twist. Wide stance, soft knees.', sets: 3 }
+          { id: 'cc', n: 'Cable Crunch (Kneeling)', sub: '3 × 12 @ 55 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=kneeling+cable+crunch', cue: 'Up from 50. The 2-second lowering is on the way <b>up</b> (resist the stack). Get it right from rep 1 this time.', sets: 3 },
+          { id: 'pallof', n: 'Pallof Press', sub: '3 × 12/side @ 30 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=pallof+press', cue: 'Up from 25 ("not too hard"). Press out, hold 2 seconds, resist the twist.', sets: 3 }
         ]
       },
       {
@@ -245,43 +254,43 @@ const data = {
     ]
   },
   tue: {
-    title: 'Tuesday · Return to Run #1 + Core',
-    meta: 'FFC treadmill · ~50 min',
+    title: 'Tuesday · Treadmill Run + Core',
+    meta: 'FFC treadmill · ~55 min',
     banners: [
-      { type: 'load', html: '<b>First run in 11 weeks.</b> This is run/walk on purpose: it rebuilds tendon and hamstring tolerance before the heart and lungs try to run away with it. Easy jog only. <b>Any hamstring tightness → walk the rest, no exceptions.</b>' },
-      { type: 'zone', html: 'Keep HR under 150. If the congestion makes you cough or wheeze, slow to a walk. Hold the rail and stop the belt if you feel any dizziness.' }
+      { type: 'zone', html: '<b>Progression: 3 × 10-minute jogs (30 min running, up from 25).</b> Sync your watch to the LifeFitness as usual and follow the clock script below. Start a regular Indoor Run on the watch, not a custom one.' },
+      runRules
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
       {
-        h: 'Pre-Run Mobility (before you start your watch)',
+        h: 'Pre-Run Mobility',
         items: [
           { type: 'checklist', items: [
             { n: 'Leg Swings', d: '10/side each direction', cue: 'Front-back and side-side, holding something for balance.', v: 'https://www.youtube.com/results?search_query=leg+swings+dynamic' },
             { n: 'Hip CARs', d: '5/side', cue: 'Controlled circles.', v: 'https://www.youtube.com/results?search_query=hip+cars' },
             { n: 'Glute Bridges', d: '15 reps', cue: 'Wake the glutes so the hamstrings don\'t do all the work.', v: 'https://www.youtube.com/results?search_query=glute+bridge+activation' },
-            { n: 'Calf Raises (slow)', d: '15 reps', cue: '3 seconds down. Preps calves and Achilles (calf-strain history).', v: 'https://www.youtube.com/results?search_query=slow+eccentric+calf+raises' }
+            { n: 'Calf Raises (slow)', d: '15 reps', cue: '3 seconds down.', v: 'https://www.youtube.com/results?search_query=slow+eccentric+calf+raises' }
           ]}
         ]
       },
       {
-        h: 'Apple Watch Workout: build once, hit start',
+        h: 'Treadmill Script: follow the treadmill clock',
         items: [
-          { type: 'interval-box', html: '<b>Custom Indoor Run (Workout app → Indoor Run → ••• → Custom):</b><br><br>⏱️ <b>WARM-UP</b>: 5:00 brisk walk (3.5 mph)<br><br>🔁 <b>REPEAT 6×:</b><br>&nbsp;&nbsp;🟣 <b>WORK</b>: 3:00 easy jog (5.5–6.0 mph, about 10:00–11:00/mi)<br>&nbsp;&nbsp;🟢 <b>RECOVER</b>: 1:00 walk<br><br>🏁 <b>COOL-DOWN</b>: 5:00 walk<br><br>Treadmill at 1% incline. Total about 34 min. The watch moves to each block on its own.' },
-          { id: 'run', n: 'Run/Walk Intervals', sub: '6 × (3 min jog / 1 min walk) · HR under 150', rest: 'Watch runs the structure', v: 'https://www.youtube.com/results?search_query=run+walk+method+return+to+running', newTag: true, newcue: '<b>Check the hamstring tomorrow morning.</b> If it\'s quiet, Saturday moves up to 5-minute jogs. Any feedback → Saturday repeats today\'s format. Note how your legs, lungs and hamstring felt.', type: 'cardio' }
+          { type: 'interval-box', html: '<b>1% incline the whole way.</b> Jog at 5.8–6.2 mph (about 9:40–10:20/mi), keeping HR under 150.<table class="script"><tr class="walk"><td>0:00–5:00</td><td>Walk · 3.5 mph</td></tr><tr class="jog"><td>5:00–15:00</td><td>Jog #1 · 10 min</td></tr><tr class="walk"><td>15:00–16:00</td><td>Walk · 3.5 mph</td></tr><tr class="jog"><td>16:00–26:00</td><td>Jog #2 · 10 min</td></tr><tr class="walk"><td>26:00–27:00</td><td>Walk · 3.5 mph</td></tr><tr class="jog"><td>27:00–37:00</td><td>Jog #3 · 10 min</td></tr><tr class="walk"><td>37:00–42:00</td><td>Cooldown walk · 3.0–3.5 mph</td></tr></table>Total 42 min. If anything tightens up, end the jog, walk to the next one, and note it.' },
+          { id: 'run', n: 'Treadmill Run/Walk', sub: '3 × (10 min jog / 1 min walk) · HR under 150', rest: 'Follow the script', v: 'https://www.youtube.com/results?search_query=run+walk+method+return+to+running', cue: 'Log distance, time and average HR from the watch. Note how the hamstring feels the next morning; that decides Saturday.', type: 'cardio' }
         ]
       },
       {
         h: 'Core',
         items: [
-          { id: 'plk', n: 'Plank', sub: '3 × 40 sec', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=plank+hold+form', cue: 'Brace and squeeze your glutes. Log seconds.', sets: 3, noWeight: true, repUnit: 'sec' },
-          { id: 'db', n: 'Dead Bugs', sub: '3 × 10/side', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=dead+bug+exercise', cue: 'Low back stays glued to the floor. Slow.', sets: 3, noWeight: true }
+          { id: 'plk', n: 'Plank', sub: '3 × 45 sec', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=plank+hold+form', cue: 'Up from 40 (RPE 4). Brace and squeeze your glutes. Log seconds.', sets: 3, noWeight: true, repUnit: 'sec' },
+          { id: 'db', n: 'Dead Bugs', sub: '3 × 10/side', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=dead+bug+exercise', cue: 'Low back glued down. Slow, exhale fully on each rep.', sets: 3, noWeight: true }
         ]
       },
       {
         h: 'Recovery',
         items: [
-          { id: 'yoga', n: 'Peloton Yoga · 10 min', sub: 'Post-run / hips', v: 'https://members.onepeloton.com/classes/yoga', cue: 'Do it right after, not as a PM session. Go easy on any deep hamstring stretch this first week.', type: 'class' },
+          { id: 'yoga', n: 'Peloton Yoga · 10 min', sub: 'Post-run / hips', v: 'https://members.onepeloton.com/classes/yoga', cue: yogaCue, type: 'class' },
           { type: 'stretch-list', items: [
             { n: 'Foam Rolling', d: '4 min · lower body', v: 'https://www.youtube.com/results?search_query=foam+rolling+lower+body+routine' },
             { n: 'Foot Rolling · frozen ball', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
@@ -294,8 +303,8 @@ const data = {
     title: 'Wednesday · Lower + Core',
     meta: 'FFC Gold Coast · ~55 min',
     banners: [
-      { type: 'load', html: '<b>The hamstring rebuild continues.</b> It feels normal, so the RDL returns today at an empty bar. Earn the weight back over the next few weeks. Same rules as before: a dull ache up to 3/10 is OK, it should settle within 24 hours, and sharp pain means stop.' },
-      { type: 'warn', html: 'Leg press at moderate depth only (hips). If the Tuesday run left the hamstring cranky this morning, skip the RDL today.' }
+      { type: 'load', html: '<b>RDL goes to 65 lb (bar + 10s).</b> 45 felt like RPE 6 with no pain. Leg curl 45, leg press 170. A dull ache up to 3/10 is OK and should settle within 24 hours; sharp pain means stop.' },
+      { type: 'warn', html: 'If Tuesday\'s run left the hamstring cranky this morning, keep the RDL at 45.' }
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
@@ -306,31 +315,31 @@ const data = {
             { n: 'Hip CARs', d: '5/side', cue: 'Controlled circles.', v: 'https://www.youtube.com/results?search_query=hip+cars' },
             { n: '90/90 Hip Switches', d: '10 total', cue: 'Rotate both knees side to side.', v: 'https://www.youtube.com/results?search_query=90+90+hip+switches' },
             { n: 'Glute Bridges', d: '15 reps', cue: 'Squeeze at the top.', v: 'https://www.youtube.com/results?search_query=glute+bridge+activation' },
-            { n: 'Bodyweight Good Morning', d: '10 reps', cue: 'Hands on hips, soft knees, hinge only as far as feels easy. Previews the RDL.', v: 'https://www.youtube.com/results?search_query=bodyweight+good+morning' }
+            { n: 'Bodyweight Good Morning', d: '10 reps', cue: 'Hands on hips, soft knees, hinge only as far as feels easy.', v: 'https://www.youtube.com/results?search_query=bodyweight+good+morning' }
           ]}
         ]
       },
       {
         h: 'Lower',
         items: [
-          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 40 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', cue: 'You finished at 35 in October. Slow lowering. This is still your main hamstring builder.', sets: 3 },
-          { id: 'rdl', n: 'Barbell Romanian Deadlift', sub: '3 × 8 @ 45 lb (empty bar)', rest: 'Rest 2:00', newTag: true, v: 'https://www.youtube.com/results?search_query=barbell+romanian+deadlift+form', newcue: '<b>First hinge in 11 weeks.</b> Empty bar, 3-second lowering, push the hips back and stop just below the knee. Don\'t chase the deep stretch yet. If sets 1–2 feel completely clean, set 3 can go to 65 (bar plus 10s). You were at 85 before the injury.', sets: 3 },
-          { id: 'lp', n: 'Leg Press', sub: '3 × 12 @ 160 lb · moderate depth', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=leg+press+form', cue: 'Stop before your knees crowd your chest (hips and ankle). RPE 7.', sets: 3 },
-          { id: 'legext', n: 'Leg Extension', sub: '3 × 12 @ 100 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=leg+extension+machine', cue: 'Slow lowering. You were at 115.', sets: 3 },
-          { id: 'cop', n: 'Copenhagen Plank', sub: '3 × 20 sec/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=copenhagen+plank', cue: 'Groin protection is back. If the left shoulder complains holding the side plank, swap to side-lying hip adduction (3 × 12/side). Log seconds.', sets: 3, noWeight: true, repUnit: 'sec' }
+          { id: 'curl', n: 'Prone (Lying) Leg Curl', sub: '3 × 12 @ 45 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=lying+leg+curl+machine', cue: 'Up from 40 (RPE 6, no pinching). Slow lowering.', sets: 3 },
+          { id: 'rdl', n: 'Barbell Romanian Deadlift', sub: '3 × 8 @ 65 lb (bar + 10s)', rest: 'Rest 2:00', warmup: '<b>Ramp:</b> 8 reps with the empty bar → working sets at 65', v: 'https://www.youtube.com/results?search_query=barbell+romanian+deadlift+form', cue: '3-second lowering, push the hips back, stop just below the knee. Don\'t chase the deep stretch. That end range is what the yoga folds were irritating.', sets: 3 },
+          { id: 'lp', n: 'Leg Press', sub: '3 × 12 @ 170 lb · moderate depth', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=leg+press+form', cue: 'Up from 160 (RPE 7.5). If the first set feels like an 8 or more, go back to 160. Stop before your knees crowd your chest.', sets: 3 },
+          { id: 'legext', n: 'Leg Extension', sub: '3 × 12 @ 100 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=leg+extension+machine', cue: 'Same weight (RPE 8 last week). Earn it at 7 before it goes up.', sets: 3 },
+          { id: 'cop', n: 'Copenhagen Plank', sub: '3 × 25 sec/side', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=copenhagen+plank', cue: 'Up from 20. If the left shoulder complains, swap to side-lying hip adduction (3 × 12/side). Log seconds.', sets: 3, noWeight: true, repUnit: 'sec' }
         ]
       },
       {
         h: 'Core',
         items: [
-          { id: 'rc', n: 'Reverse Crunch', sub: '3 × 15', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=reverse+crunch', cue: 'Curl the hips up off the floor; don\'t just swing the legs.', sets: 3, noWeight: true },
-          { id: 'hollow', n: 'Hollow Body Hold', sub: '3 × 20 sec', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=hollow+body+hold', cue: 'Low back pressed down. Bend the knees to make it easier. Log seconds.', sets: 3, noWeight: true, repUnit: 'sec' }
+          { id: 'rc', n: 'Reverse Crunch', sub: '3 × 15', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=reverse+crunch', cue: 'Curl the hips up off the floor. Slow lowering.', sets: 3, noWeight: true },
+          { id: 'hollow', n: 'Hollow Body Hold', sub: '3 × 20–25 sec', rest: 'Rest 45 sec', v: 'https://www.youtube.com/results?search_query=hollow+body+hold', cue: 'Low back pressed down. Bend your knees to make it easier. Log seconds.', sets: 3, noWeight: true, repUnit: 'sec' }
         ]
       },
       {
         h: 'Recovery',
         items: [
-          { id: 'yoga', n: 'Peloton Yoga · 10 min', sub: 'Hips + lower body', v: 'https://members.onepeloton.com/classes/yoga', cue: 'Right after the lift. Gentle on deep hamstring stretches.', type: 'class' },
+          { id: 'yoga', n: 'Peloton Yoga · 10 min', sub: 'Hips + lower body', v: 'https://members.onepeloton.com/classes/yoga', cue: yogaCue, type: 'class' },
           { type: 'stretch-list', items: [
             { n: 'Foam Rolling', d: '4 min · lower body', v: 'https://www.youtube.com/results?search_query=foam+rolling+lower+body+routine' }
           ]}
@@ -340,22 +349,23 @@ const data = {
   },
   thu: {
     title: 'Thursday · Easy Cardio + Mobility',
-    meta: 'FFC · ~55 min',
+    meta: 'FFC · ~55 min · ENT follow-up today',
     banners: [
-      { type: 'zone', html: '<b>Zone 2, no impact.</b> Bike or elliptical keeps the engine building without stacking more running on top of Tuesday. Conversational effort, HR about 130–148.' }
+      { type: 'zone', html: '<b>Zone 2, no impact.</b> Elliptical (you liked it) or bike, HR about 130–148, conversational.' },
+      { type: 'sick', html: '<b>ENT follow-up today: CT results.</b> Questions to ask: any exercise limits? What\'s behind the vertigo? What\'s the plan if this antibiotic course doesn\'t clear it? Any prep for the January pH and sleep tests? Log what they say in today\'s notes.' }
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
       {
         h: 'Cardio',
         items: [
-          { id: 'cardio', n: 'Bike or Elliptical · Zone 2', sub: '30–35 min · HR 130–148', rest: '—', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+bike', cue: 'Easy and steady. Log distance or time and average HR.', type: 'cardio' }
+          { id: 'cardio', n: 'Elliptical or Bike · Zone 2', sub: '35 min · HR 130–148', rest: '—', v: 'https://www.youtube.com/results?search_query=zone+2+cardio+elliptical', cue: 'Up 5 minutes from last week. Steady and easy. Log distance or time and average HR.', type: 'cardio' }
         ]
       },
       {
         h: 'Mobility',
         items: [
-          { id: 'yoga', n: 'Peloton Yoga · 15–20 min', sub: 'Hips + back', v: 'https://members.onepeloton.com/classes/yoga', cue: 'A full hip flow. You noticed your body cracking when the yoga dropped off; this is the fix.', type: 'class' },
+          { id: 'yoga', n: 'Peloton Yoga · 15–20 min', sub: 'Hips + back', v: 'https://members.onepeloton.com/classes/yoga', cue: 'A full hip flow. <b>Skip forward folds, wide-leg folds and standing splits</b>, or bend your knees in them.', type: 'class' },
           { type: 'stretch-list', items: [
             { n: 'Foam Rolling', d: '4 min · lower body', v: 'https://www.youtube.com/results?search_query=foam+rolling+lower+body+routine' },
             { n: 'Foot Rolling · frozen ball', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
@@ -368,7 +378,8 @@ const data = {
     title: 'Friday · Upper Pull + Core',
     meta: 'FFC Gold Coast · ~55 min',
     banners: [
-      { type: 'coach', html: '<b>Pull day.</b> Pull-ups stay well short of failure. You hit 17 in September, so 4 × 6 should feel smooth. Strict, no swinging (that\'s what twinged the left shoulder before).' }
+      { type: 'coach', html: '<b>Pull day: same weights, cleaner reps.</b> The rows broke form and the shoulder pinched on pull-ups, so pull-ups and rows hold this week. Only the pulldown goes up.' },
+      { type: 'warn', html: '<b>Shoulder check:</b> if the pinch shows up on pull-ups, switch to a chin-up grip (palms facing you) or do pulldowns instead. If numbness or tingling travels down the arm or into the hand, stop the pulling and tell a doctor.' }
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
@@ -386,30 +397,30 @@ const data = {
       {
         h: 'Pull',
         items: [
-          { id: 'pu', n: 'Pull-ups', sub: '4 × 6 (sub-max)', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=pull+up+strict+form', cue: 'Dead hang to chin over the bar. Stop if the left shoulder pinches and switch to an extra pulldown set.', sets: 4, noWeight: true },
-          { id: 'csr', n: 'Chest-Supported DB Row', sub: '3 × 10 @ 40 lb/hand', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=chest+supported+dumbbell+row', cue: 'Chest on an incline bench, both arms. You were at 45. Squeeze at the top.', sets: 3 },
-          { id: 'lpd', n: 'Lat Pulldown (Neutral Grip)', sub: '3 × 10 @ 100 lb', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=neutral+grip+lat+pulldown', cue: 'Single-cable machine. Lean back about 15°, elbows down. You were at 110.', sets: 3 },
-          { id: 'fp2', n: 'Face Pulls', sub: '3 × 15 @ 30 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=face+pull+rope', cue: 'Rope high, pull to your forehead, rotate out.', sets: 3 }
+          { id: 'pu', n: 'Pull-ups', sub: '4 × 6 (sub-max)', rest: 'Rest 2:00', v: 'https://www.youtube.com/results?search_query=pull+up+strict+form', cue: 'Same as last week (RPE 7.5). Dead hang to chin over the bar, no swinging. Chin-up grip is fine if it\'s friendlier on the shoulder.', sets: 4, noWeight: true },
+          { id: 'csr', n: 'Chest-Supported DB Row', sub: '3 × 10 @ 40 lb/hand', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=chest+supported+dumbbell+row', cue: 'Same weight, better reps: chest stays on the pad, pause 1 second at the top, slow lowering.', sets: 3 },
+          { id: 'lpd', n: 'Lat Pulldown (Neutral Grip)', sub: '3 × 10 @ 110 lb (single cable) / 55 (double cable)', rest: 'Rest 1:30', v: 'https://www.youtube.com/results?search_query=neutral+grip+lat+pulldown', cue: 'Up from 100 (RPE 7, good form). Lean back about 15°, elbows down.', sets: 3 },
+          { id: 'fp2', n: 'Face Pulls', sub: '3 × 15 @ 30 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=face+pull+rope', cue: 'Rope high, pull to your forehead, rotate out. Great for the left shoulder.', sets: 3 }
         ]
       },
       {
         h: 'Arms',
         items: [
           { id: 'bihc', n: 'Hammer Curl', sub: '3 × 10 @ 20 lb/hand', rest: 'Superset ↓', v: 'https://www.youtube.com/results?search_query=dumbbell+hammer+curl', cue: 'Neutral grip, control the lowering.', sets: 3, ssTop: true, ssLabel: 'SUPERSET · Hammer + Reverse Curl' },
-          { id: 'bicc', n: 'Reverse Cable Curl', sub: '3 × 12 @ 20 lb', rest: 'Rest 1:30 after both', v: 'https://www.youtube.com/results?search_query=reverse+cable+curl', cue: 'Overhand grip. Go straight from the hammers into these. You were at 25.', sets: 3, ssBottom: true }
+          { id: 'bicc', n: 'Reverse Cable Curl', sub: '3 × 10–12 @ 20 lb', rest: 'Rest 1:30 after both', v: 'https://www.youtube.com/results?search_query=reverse+cable+curl', cue: 'You got 10s last week. Aim for 11–12 this week before the weight goes up.', sets: 3, ssBottom: true }
         ]
       },
       {
         h: 'Core',
         items: [
-          { id: 'ccr', n: 'Captain\'s Chair Leg Raise', sub: '3 × 12', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=captains+chair+leg+raise', cue: 'Back on the pad, controlled, no swinging. Bend the knees slightly if the hamstring talks.', sets: 3, noWeight: true },
-          { id: 'rt', n: 'Russian Twist (feet down)', sub: '3 × 16 total @ 15 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=russian+twist+dumbbell', cue: 'Slow, eyes following the weight. Feet stay down this week (vertigo).', sets: 3 }
+          { id: 'ccr', n: 'Captain\'s Chair Leg Raise', sub: '3 × 12', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=captains+chair+leg+raise', cue: 'Same reps (RPE 7.5). Back on the pad, no swinging.', sets: 3, noWeight: true },
+          { id: 'rt', n: 'Russian Twist (feet down)', sub: '3 × 20 total @ 15 lb', rest: 'Rest 1:00', v: 'https://www.youtube.com/results?search_query=russian+twist+dumbbell', cue: 'Up from 16 reps. Slow, eyes following the weight.', sets: 3 }
         ]
       },
       {
         h: 'Recovery',
         items: [
-          { id: 'yoga', n: 'Peloton Yoga · 10 min', sub: 'Upper body / full body', v: 'https://members.onepeloton.com/classes/yoga', cue: 'Right after the lift.', type: 'class' },
+          { id: 'yoga', n: 'Peloton Yoga · 10 min', sub: 'Shoulders / upper body', v: 'https://members.onepeloton.com/classes/yoga', cue: 'The Dennis shoulder class worked well last week. Repeat it.', type: 'class' },
           { type: 'stretch-list', items: [
             { n: 'Foam Rolling', d: '4 min · lower body', v: 'https://www.youtube.com/results?search_query=foam+rolling+lower+body+routine' }
           ]}
@@ -418,19 +429,19 @@ const data = {
     ]
   },
   sat: {
-    title: 'Saturday · Easy Run/Walk (outside)',
-    meta: 'Lakefront · ~45 min · 47°F partly sunny',
+    title: 'Saturday · Easy Run (outside)',
+    meta: 'Lakefront · ~45 min · forecast 50°F, mostly sunny',
     banners: [
-      { type: 'zone', html: '<b>Forecast: high 47°F, partly sunny</b>, after rain Friday. A good day to run outside. Paths may be damp: watch for slick spots, wear layers, and run out into any lakefront wind and back with it.' },
-      { type: 'load', html: '<b>Pick your format from Tuesday:</b> if the hamstring was quiet Wednesday morning → 5-minute jogs (below). If it gave any feedback → repeat Tuesday\'s 3 min jog / 1 min walk. If cold air makes you cough → take it to the treadmill.' }
+      { type: 'zone', html: '<b>Forecast: high 50°F, mostly sunny.</b> Morning will be cooler, so warm up inside (your legs felt tight in the cold last week). Run out into any lakefront wind and back with it. Check the forecast Friday night.' },
+      { type: 'load', html: '<b>First continuous run: 30 minutes, no walk breaks</b> (you said the walks made it hard to restart). Only if the hamstring was quiet after Tuesday and Wednesday. Any feedback this week → do Tuesday\'s 3 × 10 min jog / 1 min walk instead.' }
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
       {
-        h: 'Pre-Run Mobility (indoors, before your watch)',
+        h: 'Pre-Run Mobility (indoors)',
         items: [
           { type: 'checklist', items: [
-            { n: 'Leg Swings', d: '10/side each direction', cue: 'Warm up inside before going out in the cold.', v: 'https://www.youtube.com/results?search_query=leg+swings+dynamic' },
+            { n: 'Leg Swings', d: '10/side each direction', cue: 'Warm up inside before the cold.', v: 'https://www.youtube.com/results?search_query=leg+swings+dynamic' },
             { n: 'Hip CARs', d: '5/side', cue: 'Controlled circles.', v: 'https://www.youtube.com/results?search_query=hip+cars' },
             { n: 'Glute Bridges', d: '15 reps', cue: 'Fire up the glutes.', v: 'https://www.youtube.com/results?search_query=glute+bridge+activation' },
             { n: 'Ankle Circles + Foot Roll', d: '~45 sec/side', cue: 'Wake up the feet.', v: 'https://www.youtube.com/results?search_query=ankle+mobility+routine' }
@@ -440,14 +451,14 @@ const data = {
       {
         h: 'Apple Watch Workout: build once, hit start',
         items: [
-          { type: 'interval-box', html: '<b>Custom Outdoor Run (Workout app → Outdoor Run → ••• → Custom):</b><br><br>⏱️ <b>WARM-UP</b>: 5:00 brisk walk<br><br>🔁 <b>REPEAT 5×:</b><br>&nbsp;&nbsp;🟣 <b>WORK</b>: 5:00 easy jog (conversational, HR under 150)<br>&nbsp;&nbsp;🟢 <b>RECOVER</b>: 1:00 walk<br><br>🏁 <b>COOL-DOWN</b>: 5:00 walk<br><br>Total about 40 min, roughly 3 miles. Flat route. No pace targets.' },
-          { id: 'lrun', n: 'Run/Walk · Outside', sub: '5 × (5 min jog / 1 min walk) · HR under 150', rest: 'Watch runs the structure', v: 'https://www.youtube.com/results?search_query=run+walk+method+return+to+running', cue: 'Easy by feel. Any hamstring tightness → walk it home. Log distance, time and average HR, plus how the hamstring and lungs felt.', type: 'cardio' }
+          { type: 'interval-box', html: '<b>Custom Outdoor Run (Workout app → Outdoor Run → ••• → Custom):</b><br><br>⏱️ <b>WARM-UP</b>: 5:00 brisk walk<br>🟣 <b>WORK</b>: 30:00 easy continuous jog (HR alert at 150)<br>🏁 <b>COOL-DOWN</b>: 5:00 walk<br><br>Total about 40 min, roughly 3.5 miles. Flat route. Make the first 5 minutes deliberately slow.' },
+          { id: 'lrun', n: 'Easy Run · Outside', sub: '30 min continuous · HR under 150', rest: 'Watch runs the structure', v: 'https://www.youtube.com/results?search_query=easy+zone+2+running', newTag: true, newcue: '<b>First continuous run since September.</b> Conversational pace. If the hamstring tightens, switch to 1-minute walks for the rest. Log distance, time and average HR, plus how the hamstring and lungs felt.', type: 'cardio' }
         ]
       },
       {
         h: 'Recovery',
         items: [
-          { id: 'syoga', n: 'Peloton Yoga · 10 min', sub: 'Post-run / hips', v: 'https://members.onepeloton.com/classes/yoga', cue: 'Right after the run.', type: 'class' },
+          { id: 'syoga', n: 'Peloton Yoga · 10 min', sub: 'Post-run / hips', v: 'https://members.onepeloton.com/classes/yoga', cue: yogaCue, type: 'class' },
           { type: 'stretch-list', items: [
             { n: 'Foam Rolling', d: '4 min · lower body', v: 'https://www.youtube.com/results?search_query=foam+rolling+lower+body+routine' },
             { n: 'Foot Rolling · frozen ball', d: '2 min/side', v: 'https://www.youtube.com/results?search_query=plantar+fascia+rolling+ball' }
@@ -460,7 +471,7 @@ const data = {
     title: 'Sunday · Rest + Export',
     meta: 'Body Check + Export',
     banners: [
-      { type: 'rest', html: '<b>Full rest.</b> Fill in the body check, then export and send me your logs and Apple Health. Biggest things to report: how the hamstring handled two run/walks and the RDL, how the chest congestion is trending, and whether you booked the doctor follow-up.' }
+      { type: 'rest', html: '<b>Full rest.</b> Fill in the body check, then export and send me your logs and Apple Health. Key things to report: what the ENT said Thursday, how the hamstring handled the 65 lb RDL and the first continuous run, and your average daily protein.' }
     ],
     sections: [
       { h: 'Daily Basics', items: [ { type: 'habits' } ] },
@@ -512,7 +523,12 @@ function renderItem(it, dayKey) {
           <div class="cl-detail">${h.d}</div>
         </div>
       </div>`;
-    }).join('')}</div>`;
+    }).join('')}
+      <div class="protein-row">
+        <div class="cl-nm">Protein today (g)</div>
+        <input class="ipt" inputmode="numeric" placeholder="e.g. 150" value="${get(dayKey+'_protein')}" onchange="set('${dayKey}_protein', this.value)">
+      </div>
+    </div>`;
   }
   if (it.type === 'checklist') {
     return `<div class="checklist">${it.items.map((s) => {
@@ -560,9 +576,9 @@ function renderItem(it, dayKey) {
   }
   if (it.type === 'week-notes') {
     return `
-      <textarea class="note-area" placeholder="Hamstring: how did the run/walks and the RDL feel? Next-morning response?" onchange="set('wk_hammy', this.value)">${get('wk_hammy')}</textarea>
-      <textarea class="note-area" placeholder="Illness: chest congestion, vertigo, did you book the doctor?" onchange="set('wk_sick', this.value)">${get('wk_sick')}</textarea>
-      <textarea class="note-area" placeholder="Morning weight (optional) + how the daily basics went" onchange="set('wk_habits', this.value)">${get('wk_habits')}</textarea>
+      <textarea class="note-area" placeholder="ENT follow-up: what did the CT show, and what did they say about exercise, the vertigo and next steps?" onchange="set('wk_ent', this.value)">${get('wk_ent')}</textarea>
+      <textarea class="note-area" placeholder="Hamstring: RDL at 65, the 30-min continuous run, next-morning response?" onchange="set('wk_hammy', this.value)">${get('wk_hammy')}</textarea>
+      <textarea class="note-area" placeholder="Morning weight (optional), protein, how the daily basics went" onchange="set('wk_habits', this.value)">${get('wk_habits')}</textarea>
       <textarea class="note-area" placeholder="Anything else / what you want next week" onchange="set('wk_notes', this.value)">${get('wk_notes')}</textarea>
       <button class="export-btn" onclick="exportWeek()">📤 Export My Week</button>`;
   }
@@ -681,8 +697,8 @@ function toggleDay() {
 }
 
 function exportWeek() {
-  let out = '=== Week of Nov 30–Dec 6 — BLOCK 5 Week 1 (December Reset · return to run · gym only) ===\n\n';
-  const dayOrder = [['mon','Monday — Upper Push + Core'],['tue','Tuesday — Return to Run #1 + Core'],['wed','Wednesday — Lower + Core'],['thu','Thursday — Easy Cardio + Mobility'],['fri','Friday — Upper Pull + Core'],['sat','Saturday — Easy Run/Walk'],['sun','Sunday — Rest']];
+  let out = '=== Week of Dec 7–13 — BLOCK 5 Week 2 (Build · runs to 30 min · ENT follow-up Thu) ===\n\n';
+  const dayOrder = [['mon','Monday — Upper Push + Core'],['tue','Tuesday — Treadmill Run + Core'],['wed','Wednesday — Lower + Core'],['thu','Thursday — Easy Cardio + Mobility'],['fri','Friday — Upper Pull + Core'],['sat','Saturday — Easy Run (outside)'],['sun','Sunday — Rest']];
   dayOrder.forEach(([k,l]) => {
     const done = logs[`${k}_done`] ? '✓' : '○';
     out += `--- ${l} ${done} ---\n`;
@@ -700,8 +716,10 @@ function exportWeek() {
     const n = dayOrder.filter(([k]) => logs[`${k}_hab_${i}`]).length;
     out += `${h.n}: ${n}/7\n`;
   });
+  const prot = dayOrder.map(([k]) => parseFloat(logs[`${k}_protein`])).filter(x => !isNaN(x));
+  out += `Protein logged: ${prot.length ? prot.join(', ') + ' g (avg ' + Math.round(prot.reduce((a,b)=>a+b,0)/prot.length) + ' g)' : '—'}\n`;
   out += '\n--- Week Notes ---\n';
-  [['wk_hammy','Hamstring'],['wk_sick','Illness'],['wk_habits','Weight/habits'],['wk_notes','Notes']].forEach(([k,l]) => {
+  [['wk_ent','ENT'],['wk_hammy','Hamstring'],['wk_habits','Weight/habits'],['wk_notes','Notes']].forEach(([k,l]) => {
     if (logs[k]) out += `${l}: ${logs[k]}\n`;
   });
   out += '\n--- Body Check ---\n';
